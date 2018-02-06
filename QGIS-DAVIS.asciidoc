@@ -1,7 +1,6 @@
 The french research create DAVIS, Urban displacement modeling software.
 QGIS has been used to carry some of the functions of DAVIS.
 
-We have deposited on GitHub all the python programs of the interface plugin.
-As well as the DAVIS source programs.
+We have deposited on GitHub all the python programs of the interface plugin, as well as the DAVIS source programs.
 
 You could find more information on web site davisg.org
