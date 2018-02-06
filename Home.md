@@ -1,1 +1,1 @@
-Welcome to the davis wiki!
+Welcome to the QGIS DAVIS wiki!
